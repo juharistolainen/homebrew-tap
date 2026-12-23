@@ -1,6 +1,6 @@
 cask "babysmash" do
-  version "1.0.2"
-  sha256 "a0b20e96c69cbd5dcbd15ba47579554ba630362b040cb9094fc39b95f31382e5"
+  version "1.0.3"
+  sha256 "55a49f4f94c50ceba47ee2d58e343b3b05ff2962d502dd4ff493b6fc321cfdcc"
 
   url "https://github.com/juharistolainen/BabySmash/releases/download/v#{version}/BabySmash_#{version}_aarch64.dmg"
   name "BabySmash"
